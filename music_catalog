@@ -1,1 +1,25 @@
-
+{
+  "artists": [
+    {
+      "name": "Arijit Singh",
+      "subtitle": "Bollywood • Soulful & Romantic",
+      "avatarUrl": "",
+      "songs": [
+        {
+          "id": "arijit_1",
+          "title": "Tum Hi Ho",
+          "artist": "Arijit Singh",
+          "audioUrl": "https://raw.githubusercontent.com/omwaghmare19-hash/sofia-music-db/main/audio/arijit_tum_hi_ho.mp3",
+          "coverUrl": "https://raw.githubusercontent.com/omwaghmare19-hash/sofia-music-db/main/thumbs/arijit_tum_hi_ho.jpg"
+        },
+        {
+          "id": "arijit_2",
+          "title": "Kesariya",
+          "artist": "Arijit Singh",
+          "audioUrl": "https://pagaliworld.com.se/music/kesariya",
+          "coverUrl": "https://pagaliworld.com.se/music/kesariya"
+        }
+      ]
+    }
+  ]
+}
